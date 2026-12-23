@@ -49672,5 +49672,39 @@
     "big_small": "2大3小",
     "zone": "0-3-1-1",
     "tail": "3-5-6-7-9"
+  },
+  {
+    "issue": "26146",
+    "date": "2026-12-21",
+    "front01": 2,
+    "front02": 11,
+    "front03": 15,
+    "front04": 21,
+    "front05": 25,
+    "back01": 2,
+    "back02": 12,
+    "sum_front": 74,
+    "span_front": 23,
+    "odd_even": "4奇1偶",
+    "big_small": "2大3小",
+    "zone": "1-2-2-0",
+    "tail": "1-1-2-5-5"
+  },
+  {
+    "issue": "26147",
+    "date": "2026-12-23",
+    "front01": 2,
+    "front02": 17,
+    "front03": 18,
+    "front04": 23,
+    "front05": 32,
+    "back01": 5,
+    "back02": 12,
+    "sum_front": 92,
+    "span_front": 30,
+    "odd_even": "2奇3偶",
+    "big_small": "3大2小",
+    "zone": "1-2-1-1",
+    "tail": "2-2-3-7-8"
   }
 ]
